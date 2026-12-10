@@ -1,16 +1,17 @@
 nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 20px 80px;
-  background-color: #111116;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 80px;
+    background-color: #111116;
+    border-bottom: 1px solid #7e6aec33;
 }
 
 nav h2 {
   font-size: 24px;
-  color: #a68af8;
-  font-weight: 400;
-  letter-spacing: 0.5px;
+  color: #806ced;
+  font-weight: 600;
+  letter-spacing: 0.7px;
 }
 
 nav ul {
@@ -29,8 +30,6 @@ nav ul li:hover {
   color: #a78bfa;
 }
 
-
-
 nav ul li a {
   color: #fff;
   text-decoration: none;
@@ -40,11 +39,6 @@ nav ul li a {
 nav ul li a:hover {
   color: #8b5cf6;
 }
-
-
-
-
-
 
 @media (max-width: 768px) {
   nav {

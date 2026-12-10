@@ -45,12 +45,13 @@
   gap: 15px;
   color: #a78bfa;
   transition: 0.3s ease;
+  border: 1px solid #8357e742;
 }
 
 .skill-card h3 {
   color: #ffffff;
-  font-size: 16px;
-  font-weight: 500;
+  font-size: 18px;
+  font-weight: 400;
 }
 
 .skill-card:hover {

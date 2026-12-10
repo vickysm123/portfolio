@@ -14,13 +14,13 @@ function Projects() {
        live: "https://music-player-xi-self.vercel.app/",
     },
     {
-      title: "ShopKart",
-      category: "E-commerce Application",
+      title: "Ecolife Developers",
+      category: "Real Estate",
       description:
-        "An e-commerce application featuring product listing, API integration, search and shopping cart functionality.",
+        "A real estate website developed with enquiry forms, interactive elements and performance improvements",
       technologies: ["React", "JavaScript", "REST API"],
       github: "",
-      live: "",
+      live: "https://www.ecolifedevelopers.com/ecolife-eon-varthur/",
     },
     {
       title: "Techmech Cranes",

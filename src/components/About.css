@@ -86,10 +86,11 @@
 }
 
 .about-description {
-  color: #a1a1aa;
-  font-size: 14px;
-  line-height: 1.9;
-  margin-bottom: 25px;
+     color: #a1a1aa;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    letter-spacing: 0.7px;
 }
 
 .about-details {
@@ -101,12 +102,13 @@
 
 .about-details span {
   color: #a78bfa;
-  font-size: 13px;
+  font-size: 14px;
 }
 
 .about-details p {
-  font-size: 14px;
-  margin-top: 5px;
+  font-size: 16px;
+    margin-top: 5px;
+    letter-spacing: 0.6px;
 }
 
 .about-button {
@@ -151,7 +153,8 @@
   }
 
   .about-details {
-    grid-template-columns: 1fr;
+           grid-template-columns: 1fr 1fr;
+        margin-bottom: 50px;
   }
 }
 

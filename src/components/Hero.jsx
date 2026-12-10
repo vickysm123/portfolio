@@ -33,8 +33,12 @@ useEffect(() => {
         </p>
 
         <div className="hero-buttons">
-          <button>View My Work</button>
-          <button>Contact Me</button>
+          <a href="#projects" className="hero-button">
+  View Work
+</a>
+       <a href="#contact" className="hero-button secondary">
+  Contact Me
+</a>
         </div>
       </div>
 
