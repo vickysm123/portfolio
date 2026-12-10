@@ -1,10 +1,12 @@
 nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 24px 80px;
-    background-color: #111116;
-    border-bottom: 1px solid #7e6aec33;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 80px;
+  background-color: #111116;
+  border-bottom: 1px solid #a186f14a;
+  border-bottom-left-radius: 18px;
+  border-bottom-right-radius: 18px;
 }
 
 nav h2 {
