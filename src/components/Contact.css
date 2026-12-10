@@ -116,3 +116,9 @@
     gap: 35px;
   }
 }
+@media (max-width: 480px) {
+  
+  .contact h2 {
+    font-size: 32px;
+  }
+}
