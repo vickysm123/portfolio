@@ -1,0 +1,92 @@
+
+.experience {
+  padding: 100px 8%;
+  background: #0b0b0b;
+}
+
+.experience-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.experience h2 {
+     font-size: 45px;
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: 0.5px;
+  margin: 15px 0;
+}
+
+.experience h2 span {
+  color: #8b5cf6;
+}
+
+.experience-description {
+  color: #a1a1aa;
+  line-height: 1.8;
+  margin-bottom: 45px;
+}
+
+.experience-card {
+  display: flex;
+  gap: 25px;
+  padding: 35px;
+  background: #171717;
+  border: 1px solid #292929;
+  border-radius: 16px;
+}
+
+.experience-icon {
+  color: #a78bfa;
+}
+
+.experience-content h3 {
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.experience-content h4 {
+  color: #a78bfa;
+  margin-bottom: 15px;
+}
+
+.experience-duration {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #a1a1aa;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.experience-content ul {
+  padding-left: 20px;
+  color: #a1a1aa;
+  line-height: 2;
+}
+
+.experience-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.experience-tags span {
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #262033;
+  color: #c4b5fd;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .experience {
+    padding: 80px 6%;
+  }
+
+  .experience-card {
+    padding: 22px;
+    gap: 15px;
+  }
+}

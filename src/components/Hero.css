@@ -1,0 +1,263 @@
+.hero {
+  min-height: 85vh;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 50px;
+  padding: 60px 80px;
+  overflow: hidden;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero-greeting {
+  color: #a78bfa;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 45px;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+.hero h1 span {
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: #fff;
+}
+
+.hero h2 {
+  font-size: 30px;
+  font-weight: 500;
+  letter-spacing: -0.5px;
+}
+
+.hero h2 {
+  font-size: 32px;
+  font-weight: 500;
+  color: #a78bfa;
+  margin-bottom: 20px;
+}
+
+.hero-description {
+  color: #a1a1aa;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 550px;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.hero-buttons button {
+  padding: 13px 25px;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid #a78bfa;
+  transition: 0.3s ease;
+}
+
+.hero-buttons button:first-child {
+  background-color: #a78bfa;
+  color: #0b0b0f;
+}
+
+.hero-buttons button:last-child {
+  background: transparent;
+  color: #ffffff;
+}
+
+.hero-buttons button:hover {
+  transform: translateY(-3px);
+}
+
+/* Right-side visual */
+
+.hero-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.visual-card {
+  width: 340px;
+  padding: 35px;
+  background: linear-gradient(145deg, #1c1c29, #111116);
+  border: 1px solid #333044;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(167, 139, 250, 0.12);
+}
+
+.visual-circle {
+  width: 85px;
+  height: 85px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #a78bfa, #6d5ce7);
+  border-radius: 50%;
+  font-size: 38px;
+  font-weight: 500;
+  color: #ffffff;
+  margin-bottom: 30px;
+}
+
+.visual-label {
+  color: #a78bfa;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.visual-card h3 {
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.visual-text {
+  color: #a1a1aa;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 25px;
+}
+
+.tech-stack span {
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #292638;
+  color: #c4b5fd;
+  font-size: 11px;
+}
+
+.floating-tag {
+  position: absolute;
+  background: #252235;
+  border: 1px solid #49405f;
+  color: #c4b5fd;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.tag-one {
+  top: 35px;
+  right: 0;
+}
+
+.tag-two {
+  bottom: 35px;
+  left: 0;
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 50px 25px;
+    gap: 20px;
+  }
+
+  .hero h1 {
+    font-size: 46px;
+  }
+
+  .hero h2 {
+    font-size: 25px;
+  }
+
+  .hero-visual {
+    min-height: 380px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 40px 20px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero h2 {
+    font-size: 21px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .visual-card {
+    width: 290px;
+    padding: 25px;
+  }
+
+  .tag-one {
+    right: -5px;
+  }
+
+  .tag-two {
+    left: -5px;
+  }
+}
+
+@keyframes smoothFadeUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 20px, 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.hero-content {
+  animation: smoothFadeUp 1s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-visual {
+  animation: smoothFadeUp 1.2s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-content,
+  .hero-visual {
+    animation: none;
+  }
+}
