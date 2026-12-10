@@ -74,7 +74,7 @@
 
 .experience-tags span {
   padding: 7px 12px;
-  border-radius: 20px;
+  border-radius: 8px;
   background: #262033;
   color: #c4b5fd;
   font-size: 12px;
@@ -95,4 +95,9 @@
   .experience h2 {
     font-size: 32px;
   }
+   
+.experience-content ul {
+     padding: 0;
+    text-align: start;
+}
 }
