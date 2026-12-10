@@ -156,6 +156,11 @@
            grid-template-columns: 1fr 1fr;
         margin-bottom: 50px;
   }
+  .about-button {
+            width: 100%;
+        display: flex;
+        justify-content: center;
+  }
 }
 
 
