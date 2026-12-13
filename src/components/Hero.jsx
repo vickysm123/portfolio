@@ -45,7 +45,7 @@ useEffect(() => {
       <div className="hero-visual">
         <div className="visual-card">
           <div className="visual-circle">
-  <img src="/profile.png" alt="Vivek - Frontend Developer" />
+  <img src="/resume.png" alt="Vivek - Frontend Developer" />
 </div>
 
           <p className="visual-label">DEVELOPER PROFILE</p>
