@@ -1,0 +1,31 @@
+.call-button {
+  position: fixed;
+  top: 70%;
+  right: 25px;
+  transform: translateY(-50%);
+  width: 45px;
+  height: 45px;
+  background: #16a34a;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  z-index: 1000;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.call-button:hover {
+  background: #15803d;
+  transform: translateY(-50%) scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .call-button {
+    right: 15px;
+    width: 40px;
+    height: 40px;
+  }
+}

@@ -6,6 +6,8 @@ import Projects from "./components/Projects";
 import Experience from "./components/Experience";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import ScrollToTop from "./components/ScrollToTop";
+import CallButton from "./components/CallButton";
 function App() {
   return(
     <div>
@@ -16,6 +18,8 @@ function App() {
      <Projects />
      <Experience />
      <Contact />
+     <ScrollToTop />
+     <CallButton />
      <Footer />
     </div>
   )
