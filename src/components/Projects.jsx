@@ -1,17 +1,35 @@
-
 import { ExternalLink, GitFork } from "lucide-react";
 import "./Projects.css";
 
 function Projects() {
+ 
   const projects = [
+    {
+      title: "CommerceIQ – React Admin Dashboard",
+      category: "React Application",
+      description:
+        "A responsive React admin dashboard featuring REST API integration, product CRUD operations, dynamic search, category filtering, pagination and reusable UI components.",
+      technologies: [
+        "React.js",
+        "JavaScript",
+        "CSS3",
+        "REST API",
+        "React Router",
+        "Vite",
+      ],
+      status: "Ongoing",
+      live: "https://commerceiq-dashboard-one.vercel.app/",
+      github: "https://github.com/vickysm123/commerceiq-dashboard",
+    },
     {
       title: "Music Player",
       category: "React Application",
       description:
         "A music player web app with a React front end and a Node.js + Express back end.",
-      technologies: ["React.js","Node.js", "JavaScript", "CSS"],
+      technologies: ["React.js", "Node.js", "JavaScript", "CSS"],
+      status: "Completed",
       github: "https://github.com/vickysm123/music-player",
-       live: "https://music-player-xi-self.vercel.app/",
+      live: "https://music-player-xi-self.vercel.app/",
     },
     {
       title: "Ecolife Developers",
@@ -19,6 +37,7 @@ function Projects() {
       description:
         "A real estate website developed with enquiry forms, interactive elements and performance improvements",
       technologies: ["React", "JavaScript", "REST API"],
+      status: "Completed",
       github: "",
       live: "https://www.ecolifedevelopers.com/ecolife-eon-varthur/",
     },
@@ -28,15 +47,17 @@ function Projects() {
       description:
         "Developed responsive business websites with enquiry forms, interactive elements and performance improvements.",
       technologies: ["HTML", "CSS", "JavaScript", "PHP"],
+      status: "Completed",
       github: "",
       live: "https://techmechcranes.com/",
     },
-     {
+    {
       title: "Elmag Transformers",
       category: "Professional Work",
       description:
         "Developed responsive business websites with enquiry forms, interactive elements and performance improvements.",
       technologies: ["HTML", "CSS", "JavaScript", "PHP"],
+      status: "Completed",
       github: "",
       live: "https://www.elmagtransformers.com/",
     },
@@ -52,30 +73,33 @@ function Projects() {
         </h2>
 
         <p className="projects-description">
-          A selection of projects that demonstrate
-          my frontend development skills.
+          A selection of projects that demonstrate my frontend development
+          skills.
         </p>
 
         <div className="projects-grid">
           {projects.map((project) => (
             <div className="project-card" key={project.title}>
-              <p className="project-category">
-                {project.category}
-              </p>
+              <p className="project-category">{project.category}</p>
 
               <h3>{project.title}</h3>
 
-              <p className="project-description">
-                {project.description}
-              </p>
+              <p className="project-description">{project.description}</p>
 
               <div className="project-tech">
                 {project.technologies.map((tech) => (
                   <span key={tech}>{tech}</span>
                 ))}
               </div>
-
+               
               <div className="project-links">
+                <span
+  className={`project-status ${
+    project.status === "Ongoing" ? "ongoing" : "completed"
+  }`}
+>
+  {project.status}
+</span>
                 {project.github && (
                   <a
                     href={project.github}
@@ -89,11 +113,7 @@ function Projects() {
                 )}
 
                 {project.live && (
-                  <a
-                    href={project.live}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
+                  <a href={project.live} target="_blank" rel="noreferrer">
                     <ExternalLink size={19} />
                     Live Website
                   </a>
