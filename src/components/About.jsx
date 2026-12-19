@@ -97,7 +97,7 @@ function About() {
 
         <a
           href="/Vivek-SM.pdf"
-          download="Vivek_SM_Resume.pdf"
+          download="Vivek_SM_Frontend_Resume.pdf"
           className="about-button"
         >
           Download Resume
