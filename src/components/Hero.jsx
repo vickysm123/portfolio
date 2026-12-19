@@ -28,8 +28,7 @@ useEffect(() => {
         <h2>Frontend Developer</h2>
 
         <p className="hero-description">
-          I build responsive, user-friendly and modern web applications using
-          React.js, JavaScript, HTML and CSS.
+         With 3+ years of professional frontend development experience, I build responsive, high-performance web applications using React.js and modern JavaScript, combining reusable components, clean code and seamless user experiences.
         </p>
 
         <div className="hero-buttons">
@@ -50,10 +49,10 @@ useEffect(() => {
 
           <p className="visual-label">DEVELOPER PROFILE</p>
 
-          <h3>Building for the Web.</h3>
+          <h3>Crafting Beyond the Interface.</h3>
 
           <p className="visual-text">
-            Turning ideas into responsive digital experiences.
+            Building intuitive, high-performance experiences with React.js and modern JavaScript.
           </p>
 
           <div className="tech-stack">

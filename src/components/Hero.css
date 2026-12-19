@@ -128,8 +128,9 @@
 }
 
 .visual-card h3 {
-  font-size: 25px;
-  margin-bottom: 12px;
+     font-size: 19px;
+    margin-bottom: 12px;
+    font-weight: 500;
 }
 
 .visual-text {

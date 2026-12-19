@@ -48,7 +48,7 @@ function About() {
       </div>
 
       <div className="about-content">
-        <p className="section-label">GET TO KNOW ME</p>
+      
 
         <h2>
           About <span>Me</span>

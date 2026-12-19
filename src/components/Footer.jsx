@@ -6,11 +6,7 @@ function Footer() {
   return (
     <footer className="footer">
       <div className="footer-container">
-        <h2>Vivek <span>SM</span></h2>
-
-        <p>
-          Building responsive and user-friendly web experiences.
-        </p>
+      
 
         <div className="footer-links">
           <a href="#home">Home</a>
