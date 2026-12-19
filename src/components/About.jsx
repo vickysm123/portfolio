@@ -96,7 +96,7 @@ function About() {
         </div>
 
         <a
-          href="/Vivek-SM.pdf"
+          href="/Vivek_SM_Frontend_Resume.pdf"
           download="Vivek_SM_Frontend_Resume.pdf"
           className="about-button"
         >
