@@ -35,7 +35,15 @@
   border: 1px solid #292929;
   border-radius: 16px;
 }
-
+.experience-card-one {
+  display: flex;
+  gap: 25px;
+  padding: 35px;
+  background: #171717;
+  border: 1px solid #292929;
+  border-radius: 16px;
+  margin-top: 40px;
+}
 .experience-icon {
   color: #a78bfa;
 }

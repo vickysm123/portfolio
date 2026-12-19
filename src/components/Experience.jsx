@@ -65,6 +65,52 @@ function Experience() {
             </div>
           </div>
         </div>
+         <div className="experience-card-one">
+          <div className="experience-icon">
+            <Briefcase size={24} />
+          </div>
+
+          <div className="experience-content">
+            <h3>Front-End Developer</h3>
+
+            <a href="#"  target="_blank"><h4>Bmp Infotech</h4></a>
+
+            <div className="experience-duration">
+              <Calendar size={16} />
+              <span>February 2023 – Septemper 2025</span>
+            </div>
+
+            <ul>
+              <li>
+              Started as a Web Development Intern and progressed to a Frontend Developer role.
+              </li>
+              <li>
+               Developed responsive, user-friendly websites for multiple client projects using HTML5, CSS3, JavaScript and Bootstrap.
+              </li>
+              <li>
+              Contributed to dynamic web application development using PHP and CodeIgniter.
+              </li>
+              <li>
+               Implemented interactive UI components, enquiry forms and custom website functionalities.
+              </li>
+              <li>
+              Performed debugging, bug fixing and cross-browser compatibility testing.
+              </li>
+              <li>
+                Collaborated with team members to deliver high-quality web solutions based on client requirements.
+              </li>
+            </ul>
+
+            <div className="experience-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Jquery</span>
+              <span>Bootstrap</span>
+              <span>PHP</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );
