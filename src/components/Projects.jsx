@@ -23,9 +23,9 @@ function Projects() {
     },
     {
       title: "Music Player",
-      category: "React Application",
+      category: "Full Stack Web Application",
       description:
-        "A music player web app with a React front end and a Node.js + Express back end.",
+        "A full-stack music player built with React and Express. It serves songs through a REST API and includes playback controls, a progress bar and volume control.",
       technologies: ["React.js", "Node.js", "JavaScript", "CSS"],
       status: "Completed",
       github: "https://github.com/vickysm123/music-player",
